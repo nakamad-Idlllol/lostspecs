@@ -1,9 +1,9 @@
 {
-  "batch": "20261201-083608",
-  "path": "data/publisher/20261201-083608",
+  "batch": "20261202-151110",
+  "path": "data/publisher/20261202-151110",
   "summary": {
-    "batch": "20261201-083608",
-    "generatedAt": "2026-12-01T08:46:23.877Z",
+    "batch": "20261202-151110",
+    "generatedAt": "2026-12-02T15:21:33.823Z",
     "requestedApply": true,
     "autoApplyEnabled": true,
     "totalCandidates": 50,
@@ -12,7 +12,7 @@
     "rejectedCount": 50,
     "reasonsHistogram": {
       "decision_not_candidate_ready": 50,
-      "confidence_too_low": 47,
+      "confidence_too_low": 46,
       "candidate_type_not_auto_publishable": 50,
       "source_url_already_used": 50,
       "linked_existing_entry": 50,

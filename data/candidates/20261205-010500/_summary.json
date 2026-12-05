@@ -1,0 +1,12 @@
+{
+  "batch": "20261205-010500",
+  "generatedAt": "2026-12-05T01:15:17.875Z",
+  "total": 50,
+  "candidateReadyCount": 0,
+  "needsReviewCount": 50,
+  "holdCount": 0,
+  "autoEligibleCount": 0,
+  "templateFilledCount": 50,
+  "evidenceUpdateCount": 50,
+  "newEntryCount": 0
+}

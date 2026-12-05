@@ -1,9 +1,9 @@
 {
-  "batch": "20261203-194310",
-  "path": "data/publisher/20261203-194310",
+  "batch": "20261205-010500",
+  "path": "data/publisher/20261205-010500",
   "summary": {
-    "batch": "20261203-194310",
-    "generatedAt": "2026-12-03T19:53:28.476Z",
+    "batch": "20261205-010500",
+    "generatedAt": "2026-12-05T01:15:17.925Z",
     "requestedApply": true,
     "autoApplyEnabled": true,
     "totalCandidates": 50,

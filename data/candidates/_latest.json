@@ -1,9 +1,9 @@
 {
-  "batch": "20261212-094709",
-  "path": "data/candidates/20261212-094709",
+  "batch": "20261213-073723",
+  "path": "data/candidates/20261213-073723",
   "summary": {
-    "batch": "20261212-094709",
-    "generatedAt": "2026-12-12T09:57:25.378Z",
+    "batch": "20261213-073723",
+    "generatedAt": "2026-12-13T07:47:40.929Z",
     "total": 50,
     "candidateReadyCount": 0,
     "needsReviewCount": 50,

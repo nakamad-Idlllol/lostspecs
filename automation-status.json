@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:01:02.235Z",
+  "generatedAt": "2026-12-22T23:32:04.334Z",
   "site": {
     "version": "0.4.6",
     "updatedAt": "2026-12-22"
@@ -25,9 +25,9 @@
     }
   },
   "latest": {
-    "extractedBatch": "20261222-005043",
+    "extractedBatch": "20261222-232135",
     "extractedSummary": {
-      "batch": "20261222-005043",
+      "batch": "20261222-232135",
       "processed": 50,
       "thresholds": {
         "candidateReadyMin": 85,
@@ -36,12 +36,12 @@
       "holdCount": 38,
       "candidateReadyCount": 12,
       "needsReviewCount": 0,
-      "generatedAt": "2026-12-22T01:01:02.116Z"
+      "generatedAt": "2026-12-22T23:32:04.203Z"
     },
-    "candidatesBatch": "20261222-005043",
+    "candidatesBatch": "20261222-232135",
     "candidatesSummary": {
-      "batch": "20261222-005043",
-      "generatedAt": "2026-12-22T01:01:02.163Z",
+      "batch": "20261222-232135",
+      "generatedAt": "2026-12-22T23:32:04.250Z",
       "total": 50,
       "candidateReadyCount": 0,
       "needsReviewCount": 50,
@@ -51,10 +51,10 @@
       "evidenceUpdateCount": 50,
       "newEntryCount": 0
     },
-    "publisherBatch": "20261222-005043",
+    "publisherBatch": "20261222-232135",
     "publisherSummary": {
-      "batch": "20261222-005043",
-      "generatedAt": "2026-12-22T01:01:02.207Z",
+      "batch": "20261222-232135",
+      "generatedAt": "2026-12-22T23:32:04.302Z",
       "requestedApply": true,
       "autoApplyEnabled": true,
       "totalCandidates": 50,

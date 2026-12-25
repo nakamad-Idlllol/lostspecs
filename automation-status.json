@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-24T23:17:35.629Z",
+  "generatedAt": "2026-12-25T23:14:14.551Z",
   "site": {
     "version": "0.4.6",
-    "updatedAt": "2026-12-24"
+    "updatedAt": "2026-12-25"
   },
   "deployment": {
     "provider": "vercel",
@@ -25,23 +25,23 @@
     }
   },
   "latest": {
-    "extractedBatch": "20261224-230613",
+    "extractedBatch": "20261225-230354",
     "extractedSummary": {
-      "batch": "20261224-230613",
+      "batch": "20261225-230354",
       "processed": 50,
       "thresholds": {
         "candidateReadyMin": 85,
         "needsReviewMin": 55
       },
-      "holdCount": 40,
-      "candidateReadyCount": 10,
+      "holdCount": 38,
+      "candidateReadyCount": 12,
       "needsReviewCount": 0,
-      "generatedAt": "2026-12-24T23:17:35.510Z"
+      "generatedAt": "2026-12-25T23:14:14.435Z"
     },
-    "candidatesBatch": "20261224-230613",
+    "candidatesBatch": "20261225-230354",
     "candidatesSummary": {
-      "batch": "20261224-230613",
-      "generatedAt": "2026-12-24T23:17:35.555Z",
+      "batch": "20261225-230354",
+      "generatedAt": "2026-12-25T23:14:14.479Z",
       "total": 50,
       "candidateReadyCount": 0,
       "needsReviewCount": 50,
@@ -51,10 +51,10 @@
       "evidenceUpdateCount": 50,
       "newEntryCount": 0
     },
-    "publisherBatch": "20261224-230613",
+    "publisherBatch": "20261225-230354",
     "publisherSummary": {
-      "batch": "20261224-230613",
-      "generatedAt": "2026-12-24T23:17:35.600Z",
+      "batch": "20261225-230354",
+      "generatedAt": "2026-12-25T23:14:14.521Z",
       "requestedApply": true,
       "autoApplyEnabled": true,
       "totalCandidates": 50,
